@@ -1,0 +1,26 @@
+.w-50{
+  width: 50%;
+  height: 300px;
+  margin-left: 25%;
+  border: 2px ;
+  padding-top: 3rem;
+}
+
+.active{
+  opacity: 0.5;
+}
+
+.w-25{
+  width: 25%;
+  height: 200px;
+  cursor: pointer;
+}
+
+.hovered{
+  width: 30%;
+  height: 250px;
+}
+
+.selection-img{
+  padding-left: 20%;
+}
